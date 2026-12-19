@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "voices": [
+    {
+      "id": "arcade-storyteller-b",
+      "status": "released",
+      "engine": "VoxCPM2",
+      "runtime": "VoxGen 0.7.67",
+      "conditioning": "reference",
+      "card": "voices/arcade-storyteller/README.md",
+      "listening_url": "https://farmkade.com/arcade.html",
+      "reference_audio": "withheld",
+      "sample": "voices/arcade-storyteller/sample.mp3"
+    },
+    {
+      "id": "workshop-presenter-e",
+      "status": "released",
+      "engine": "VoxCPM2",
+      "runtime": "VoxGen 0.7.67",
+      "conditioning": "ultimate continuation",
+      "card": "voices/workshop-presenter/README.md",
+      "listening_url": "https://farmkade.com/workshop.html",
+      "reference_audio": "withheld",
+      "sample": "voices/workshop-presenter/sample.mp3"
+    }
+  ]
+}
