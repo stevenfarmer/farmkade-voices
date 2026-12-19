@@ -1,5 +1,7 @@
 # farmkade voices
 
+[Open the listening room](https://stevenfarmer.github.io/farmkade-voices/) to play both samples in your browser.
+
 A listening library and build notebook for synthetic voices made for farmkade and other projects. The goal is to make voices easy to audition, compare, and return to without digging through old renders.
 
 | Voice | What it sounds like | Listen | Voice card |
