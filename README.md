@@ -7,7 +7,7 @@ A listening library and build notebook for synthetic voices made for farmkade an
 | Arcade Storyteller · B | Warm, grainy baritone that sounds like a friend telling a story | [14-second MP3](voices/arcade-storyteller/sample.mp3) · [Full narration](https://farmkade.com/arcade.html) | [Arcade Storyteller](voices/arcade-storyteller/README.md) |
 | Workshop Presenter · E | Bright and conversational, with energy that doesn't rush the listener | [14-second MP3](voices/workshop-presenter/sample.mp3) · [Full narration](https://farmkade.com/workshop.html) | [Workshop Presenter](voices/workshop-presenter/README.md) |
 
-These two voices shipped on farmkade.com. This catalog starts with the released voices, not every audition or private project recording. The [catalog](catalog.json) lists stable IDs for tools; [the workflow](docs/workflow.md) covers generation, audition, and release.
+These two voices shipped on farmkade.com. This catalog starts with the released voices, not every audition or private project recording. The [catalog](catalog.json) lists stable IDs for tools; [the workflow](docs/workflow.md) covers generation, audition, and release. [Tools and setup](docs/tools.md) explains VoxCPM2, VoxGen, Chatterbox Turbo, and the audio finishing tools.
 
 ## What is public?
 
